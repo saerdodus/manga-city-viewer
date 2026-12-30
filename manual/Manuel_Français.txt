@@ -1,4 +1,4 @@
-﻿Viseur manga 1.1
+﻿Viseur manga 1.2
 
 Des maquettes 3D tirées de données urbaines réelles, pour chercher un angle et créer des images de décor de manga.
 
@@ -39,7 +39,7 @@ Afficher, masquer
   Vous pouvez masquer les arbres, les fils électriques, les véhicules, le mobilier urbain, les rails et le monorail, les trains. Si vous dessinez les voitures vous-même ou les confiez à un assistant, masquez les véhicules.
   Masquer d’un clic : appuyez sur G ; l’objet sous la souris devient rouge, un clic le masque, et son ombre disparaît avec lui.
     « Entier » masque tout l’objet, « Partie » seulement un morceau (par exemple un mur de bâtiment). Maintenez Alt pour passer provisoirement de l’un à l’autre.
-    Ctrl + Z annule ; vous pouvez aussi réafficher un seul objet dans la liste, qui montre les 8 derniers, ou tout afficher. Esc pour quitter. Le sol et les routes ne peuvent pas être masqués.
+    Ctrl + Z annule ; vous pouvez aussi réafficher un seul objet dans la liste, qui montre les 8 derniers, ou tout afficher. Esc pour quitter. Le sol et les routes au sol ne peuvent pas être masqués ; les voies surélevées, si, tronçon par tronçon (sauf à Chiba).
     Sur un clavier AZERTY, Ctrl + Z n’annule que tant que ce mode est actif ; sinon, utilisez le bouton « Annuler ».
     Les objets masqués sont conservés dans les réglages et les signets.
 
@@ -88,6 +88,6 @@ Droits d’auteur
 
 À propos des modèles
   La position, les contours et la hauteur des bâtiments viennent de données réelles ; les façades, les fenêtres, les enseignes, les véhicules et les objets de rue sont générés par le programme et diffèrent de la réalité.
-  Les routes suivent le terrain : les voies surélevées, comme l’autoroute urbaine de Shinjuku, ne sont pas en hauteur. Les viaducs ferroviaires, eux, sont représentés.
+  Les voies surélevées, comme l’autoroute urbaine de Shinjuku, reposent sur des piles, à peu près à leur hauteur réelle. La forme des piles, des parapets et des murs antibruit est générée. Les passerelles et les dalles piétonnes manquent. Le modèle de Chiba est plus ancien : le monorail et les ponts devant la gare sont en hauteur, les autres ponts routiers suivent le terrain.
   Toutes les enseignes sont vierges, sans marque ni texte. Si un bâtiment précis doit être reconnaissable, complétez le dessin d’après des photos.
   Les données datent d’une année précise. Les bâtiments construits ou démolis depuis ne correspondent pas à l’état actuel.
