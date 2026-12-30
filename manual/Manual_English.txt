@@ -1,0 +1,92 @@
+﻿Manga Viewfinder 1.0
+
+3D models made from real city data, for finding camera angles and making pictures for manga backgrounds.
+
+Starting
+  Unpack the whole download first, then double-click "manga-city-viewer.exe". Nothing needs to be installed.
+  You need Windows 10 or 11 (64-bit) and a graphics card that supports Vulkan.
+  The program has no digital signature, so Windows may show a warning the first time you open it. Click "More info", then "Run anyway".
+  Settings, bookmarks and the encrypted API key are kept in %APPDATA%\MangaCityViewer, not in the program folder. If you no longer need the program, delete both folders.
+
+City models
+  The models are in the "model" folder next to the program. Each city has two files with the same name, one ending in .citymodel and one in .objects. Keep them together. Without the .objects file the city still opens, but you can't click objects to hide them.
+  The download contains Kanazawa Station and Matsumoto Station, each with a radius of 600 m.
+  Shinjuku Station (radius 2 km) is a separate download. Unpack it and put its two files into the "model" folder. This model is large and needs more memory and a better graphics card.
+  If there are several models, the program asks at every start which city to open. The cities are listed by their Japanese names: 金沢駅 is Kanazawa, 松本駅 is Matsumoto, 新宿駅 is Shinjuku. If there is only one model, it opens directly.
+  To change to another city, close the program and open it again.
+
+Language
+  Use the globe icon at the top right to switch: 简体中文, 繁體中文, English, 日本語, 한국어, Français. The change takes effect at once and is remembered the next time you open the program.
+  On the very first start the program is in Chinese. The window that asks for the city has a language menu at the bottom (globe icon): choose English there, then click a city.
+  The names of the exported files follow the chosen language.
+  The manuals in the other languages are next to this file.
+
+Framing
+  "Places" at the top right has preset positions. They are found automatically for each city, so the number differs. The names say what you see, for example "Near the station", "Main road 1", "By the railway" or "Low aerial view 1".
+  W A S D to move, E / Q to go up and down, drag with the left button to look around, wheel for speed, Ctrl + wheel for focal length.
+  Under "Framing" you can set the flying, walking and running speeds separately. Hold Shift while walking to run.
+  Tab enters game view, Esc exits. F switches between flying and walking. H shows all keys.
+  M switches between the small map, the large map and no map. Click the map to go there.
+  Ctrl + B saves the current view as a bookmark. The list shows only the bookmarks of the city that is open.
+  What you see inside the frame is exactly what the exported picture will show. Choose its size in pixels under "Format".
+
+Style
+  There are five styles: Normal, Layout, Line, Gray and Tone.
+  "Layout" keeps only the outlines of buildings, roads and large objects, without windows, textures, solid black or shadows. It is a good base for drawing the details yourself.
+  "Shadows" can be set to All, No cast (no cast shadows) or Off. When it is off, sides facing away from the light get no gray either, so you can draw the shadows yourself.
+
+Show and hide
+  You can turn off Trees, Power lines, Vehicles, Street objects, Rail & monorail and Trains. If you or your assistant will draw the cars, turn off Vehicles.
+  Click to hide objects: press G and point at an object. It turns red; click to hide it, and its shadow disappears too.
+    "Whole" hides the whole object, "Part" hides only one piece (for example one wall of a building). Hold Alt to switch for a moment.
+    Ctrl + Z undoes. You can also restore single objects in the list, which shows the last 8, or restore all. Esc exits. The ground and roads can't be hidden.
+    Hidden objects are remembered in the parameters and bookmarks.
+
+Export
+  Click "Create preview". The results are saved in the "Output" folder next to the program, each time in a new subfolder named after the date and time:
+    Layout.png, Line.png, Gray.png, Tone.png, Layers.psd (three layers: Paper, Tone, Line), Parameters.json
+  If you don't need the PSD, turn off "Also save a layered PSD" under "Export".
+  The "Output" folder is named in the language you use for your first picture and keeps that name when you change the language.
+  If the program can't write to its own folder, the pictures go to the folder MangaCityViewer in your Documents.
+
+Parameters
+  "Copy parameters" copies a piece of text with the camera position, format, style, hidden objects and model hash.
+  Bring it back with "Paste parameters", and you get the same view again. This also works for someone else who has the same city model.
+  The text and the file Parameters.json also contain the latitude and longitude of the camera and the note you typed under "Parameters". Keep that in mind before you send them to anyone.
+  "Paste parameters" also finds parameters in the middle of chat text. If the model hash is different, you are warned first.
+
+AI detail (optional)
+  No API key is included. Everything else works without this part. To use it, you need your own key, and you pay the provider yourself.
+  Under "AI detail", choose a service:
+    "Google (official)": Google's Gemini API with the model gemini-nano-banana-3 (Nano Banana 3).
+    "Custom": enter the address, auth header and model ID yourself. The address must start with https://, and the service must be compatible with the image generation of the Gemini API.
+  Paste your own API key and save it, then click "Add AI detail to this view…".
+  Windows encrypts the key before it is stored on this computer. Only the current Windows user can use it, and it is never written into parameters or pictures. Keys for different service addresses are kept apart.
+  Before each request you see where it is sent and the estimated cost. Nothing is sent until you click "Send once". A failed request is not sent again automatically.
+  The cost is only an estimate; the provider's bill is what counts. For Google it is based on the list prices of December 2026. For a custom service, enter the real price yourself in the window that asks before sending.
+  A request that you cancel or that times out may still have been billed. Check your bill before you send it again.
+  Only the grayscale picture and the prompt are uploaded. The prompt includes any requests you typed in.
+  The result is saved in the same subfolder as AI-detail.png. Earlier pictures are not overwritten. The file prompt.txt next to it holds the prompt that was used.
+  The program connects to the internet only when you use AI detail.
+
+When you publish, please credit the data sources
+  You can print this in the colophon, the afterword or the description of your work. For Kanazawa Station:
+    Some backgrounds were made by processing the following data:
+    MLIT Project PLATEAU, 3D city model (Kanazawa City, FY2024)
+    Geospatial Information Authority of Japan (GSI), elevation tiles
+    © OpenStreetMap contributors (ODbL), openstreetmap.org/copyright
+  In a Japanese publication, use the original names: 国土交通省 Project PLATEAU「3D都市モデル（金沢市 2024年度）」 and 国土地理院 標高タイル.
+  For another city, change the name and the year. The exact names are under "Data sources" in the "About" window at the top right. Name every city you used.
+
+Copyright
+  Program: Copyright (C) 2026 saerdodus. It is provided as is, without any warranty. The licences of the third-party parts are in THIRD-PARTY.txt in the program folder.
+  To recommend the program to someone, send them the address of the download page:
+    https://github.com/saerdodus/manga-city-viewer
+  The pictures you make with the program are yours. You may publish and sell them without naming the program. The data sources still have to be credited.
+  The city model files contain OpenStreetMap data. If you pass them on publicly, keep the data credits; the ODbL applies to that data.
+
+About the models
+  The positions, outlines and heights of the buildings come from real data. Facades, windows, signs, vehicles and street objects are generated by the program and differ from the real ones.
+  Roads lie on the terrain. Elevated roads, such as the Shuto Expressway in Shinjuku, are not raised. Elevated railways are.
+  All signs are left blank, without trademarks or text. If a building needs to be recognizable, add the details from photos.
+  The data is from a certain year. Buildings that were built or torn down later will not match what is there today.

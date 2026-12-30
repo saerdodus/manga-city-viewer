@@ -1,0 +1,93 @@
+﻿Viseur manga 1.0
+
+Des maquettes 3D tirées de données urbaines réelles, pour chercher un angle et créer des images de décor de manga.
+
+Démarrage
+  Décompressez d’abord entièrement le fichier téléchargé, puis double-cliquez sur « manga-city-viewer.exe ». Aucune installation n’est nécessaire.
+  Il faut Windows 10 ou 11 en 64 bits et une carte graphique compatible Vulkan.
+  Le programme n’a pas de signature numérique. À la première ouverture, Windows peut afficher un avertissement : cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».
+  Les préférences, les signets et la clé API chiffrée se trouvent dans %APPDATA%\MangaCityViewer, et non dans le dossier du programme. Si vous n’utilisez plus le programme, supprimez les deux dossiers.
+
+Modèles de ville
+  Les modèles sont dans le dossier model, à côté du programme. Chaque ville comprend deux fichiers du même nom, l’un en .citymodel, l’autre en .objects ; ils doivent rester ensemble. Sans le fichier .objects, la ville s’ouvre quand même, mais vous ne pouvez pas masquer d’objets d’un clic.
+  Le téléchargement contient la gare de Kanazawa et la gare de Matsumoto, avec un rayon de 600 m chacune.
+  La gare de Shinjuku (rayon de 2 km) se télécharge à part : décompressez l’archive et placez ses deux fichiers dans le dossier model. Ce modèle est volumineux ; il demande plus de mémoire et une meilleure carte graphique.
+  S’il y a plusieurs modèles, le programme demande à chaque démarrage quelle ville ouvrir. Les villes y sont indiquées par leur nom japonais : 金沢駅 pour Kanazawa, 松本駅 pour Matsumoto, 新宿駅 pour Shinjuku. S’il n’y en a qu’un, il s’ouvre directement.
+  Pour changer de ville, fermez le programme et rouvrez-le.
+
+Langue
+  L’icône de globe en haut à droite permet de choisir : 简体中文, 繁體中文, English, 日本語, 한국어, Français. Le changement est immédiat et conservé pour la prochaine ouverture.
+  Au tout premier démarrage, le programme est en chinois. La fenêtre où l’on choisit la ville a un menu des langues en bas (icône de globe) : choisissez-y Français, puis cliquez sur une ville.
+  Les noms des fichiers créés suivent la langue choisie.
+  Les manuels dans les autres langues se trouvent à côté de ce fichier.
+
+Cadrage
+  « Lieux », en haut à droite, propose des emplacements prédéfinis. Ils sont trouvés automatiquement pour chaque ville, leur nombre varie donc. Leur nom dit ce que l’on voit, par exemple « Près de la gare », « Rue principale 1 », « Le long de la voie ferrée » ou « Plongée à basse altitude 1 ».
+  W A S D pour se déplacer, E / Q pour monter et descendre, bouton gauche maintenu pour tourner la vue, molette pour la vitesse, Ctrl + molette pour la focale. Sur un clavier AZERTY, ce sont les touches Z Q S D et E / A.
+  Dans « Cadrage », vous réglez séparément les vitesses de vol, de marche et de course. À pied, maintenez Shift pour courir.
+  Tab active le mode jeu, Esc le quitte. F fait passer du vol à la marche. H affiche toutes les touches.
+  M affiche la petite carte, la grande carte ou aucune carte. Cliquez sur la carte pour vous rendre à cet endroit.
+  Ctrl + B enregistre la vue actuelle dans les signets. La liste ne montre que les signets de la ville ouverte.
+  Ce qui se trouve dans le cadre est exactement ce qui sera dans l’image finale. Sa taille en pixels se choisit dans « Format ».
+
+Style
+  Cinq styles : Normal, Compo, Trait, Gris, Trame.
+  « Compo » ne garde que les contours des bâtiments, des routes et des grands objets, sans fenêtres, textures, aplats noirs ni ombres : idéal pour dessiner vous-même les détails par-dessus.
+  « Ombres » propose Toutes, Propres (sans ombres portées) ou Aucune. Avec Aucune, les faces à l’ombre ne sont pas grisées non plus : vous dessinez les ombres vous-même.
+
+Afficher, masquer
+  Vous pouvez masquer les arbres, les fils électriques, les véhicules, le mobilier urbain, les rails et le monorail, les trains. Si vous dessinez les voitures vous-même ou les confiez à un assistant, masquez les véhicules.
+  Masquer d’un clic : appuyez sur G ; l’objet sous la souris devient rouge, un clic le masque, et son ombre disparaît avec lui.
+    « Entier » masque tout l’objet, « Partie » seulement un morceau (par exemple un mur de bâtiment). Maintenez Alt pour passer provisoirement de l’un à l’autre.
+    Ctrl + Z annule ; vous pouvez aussi réafficher un seul objet dans la liste, qui montre les 8 derniers, ou tout afficher. Esc pour quitter. Le sol et les routes ne peuvent pas être masqués.
+    Sur un clavier AZERTY, Ctrl + Z n’annule que tant que ce mode est actif ; sinon, utilisez le bouton « Annuler ».
+    Les objets masqués sont conservés dans les réglages et les signets.
+
+Rendu
+  Cliquez sur « Créer l’aperçu ». Le résultat est enregistré dans le dossier « Rendus », à côté du programme, chaque fois dans un nouveau sous-dossier qui porte la date et l’heure :
+    Compo.png, Trait.png, Gris.png, Trame.png, Calques.psd (trois calques : Papier, Trame, Trait), Réglages.json
+  Si vous n’avez pas besoin du PSD, désactivez « Enregistrer aussi un PSD à calques » dans « Rendu ».
+  Le nom du dossier « Rendus » dépend de la langue utilisée pour la première image ; il ne change plus ensuite, même si vous changez de langue.
+  Si le programme ne peut pas écrire dans son propre dossier, les images vont dans le dossier MangaCityViewer de votre dossier Documents.
+
+Réglages
+  « Copier les réglages » copie un texte qui contient la position de la caméra, le format, le style, les objets masqués et l’empreinte du modèle.
+  Avec « Coller les réglages », vous retrouvez la même vue. Cela fonctionne aussi chez une autre personne qui a le même modèle de ville.
+  Ce texte et le fichier Réglages.json contiennent aussi la latitude et la longitude de la caméra, ainsi que la note saisie dans « Réglages ». Pensez-y avant de les envoyer à quelqu’un.
+  « Coller les réglages » reconnaît aussi des réglages placés au milieu d’un message. Si l’empreinte du modèle est différente, un avertissement s’affiche d’abord.
+
+Finition IA (facultatif)
+  Aucune clé API n’est fournie. Tout le reste fonctionne sans cette partie. Pour l’utiliser, il vous faut votre propre clé, et les frais sont à votre charge.
+  Dans « Finition IA », choisissez le service :
+    « Google officiel » : l’API Gemini de Google, avec le modèle gemini-nano-banana-3 (Nano Banana 3).
+    « Personnalisé » : vous saisissez vous-même l’adresse, l’en-tête d’authentification et l’ID du modèle. L’adresse doit commencer par https:// et le service doit être compatible avec la génération d’images de l’API Gemini.
+  Collez votre clé API et enregistrez-la, puis cliquez sur « Finition IA de la vue… ».
+  La clé est chiffrée par Windows et enregistrée sur cet ordinateur ; seul l’utilisateur Windows actuel peut s’en servir. Elle n’est jamais écrite dans les réglages ni dans les images. Les clés de services différents sont enregistrées séparément.
+  Avant chaque envoi, le destinataire et le coût estimé s’affichent. Rien ne part tant que vous n’avez pas cliqué sur « Envoyer une fois ». En cas d’échec, rien n’est renvoyé automatiquement.
+  Le coût n’est qu’une estimation : la facture du fournisseur fait foi. Pour Google, il repose sur les tarifs publics de décembre 2026. Pour un service personnalisé, saisissez vous-même le prix réel dans la fenêtre de confirmation.
+  Une requête annulée ou restée sans réponse a peut-être été facturée malgré tout. Consultez votre facture avant de la renvoyer.
+  Seuls l’image en niveaux de gris et le prompt sont envoyés. Le prompt comprend aussi les demandes que vous avez saisies.
+  Le résultat est enregistré dans le même sous-dossier sous le nom Finition-IA.png. Les images précédentes ne sont pas écrasées. Le fichier prompt.txt, enregistré à côté, contient le prompt utilisé.
+  Le programme ne se connecte à Internet que lorsque vous utilisez la finition IA.
+
+Sources à mentionner en cas de publication
+  Placez-les par exemple dans les mentions légales, la postface ou la présentation de l’œuvre. Pour la gare de Kanazawa :
+    Certains décors ont été réalisés à partir des données suivantes, modifiées :
+    MLIT Project PLATEAU, maquette 3D (ville de Kanazawa, 2024)
+    GSI (institut géographique du Japon), tuiles d’altitude
+    © les contributeurs d’OpenStreetMap (ODbL), openstreetmap.org/copyright
+  Dans une publication japonaise, utilisez les noms d’origine : 国土交通省 Project PLATEAU「3D都市モデル（金沢市 2024年度）」 et 国土地理院 標高タイル.
+  Pour une autre ville, changez le nom et l’année. Les noms exacts figurent sous « Sources des données » dans la fenêtre « À propos », en haut à droite. Citez toutes les villes utilisées.
+
+Droits d’auteur
+  Programme : Copyright (C) 2026 saerdodus. Il est fourni tel quel, sans aucune garantie. Les licences des composants tiers figurent dans THIRD-PARTY.txt, dans le dossier du programme.
+  Pour recommander le programme à quelqu’un, envoyez-lui l’adresse de la page de téléchargement :
+    https://github.com/saerdodus/manga-city-viewer
+  Les images que vous créez avec le programme vous appartiennent. Vous pouvez les publier et les vendre sans citer le programme. Les sources des données restent à mentionner.
+  Les fichiers des modèles de ville contiennent des données d’OpenStreetMap. Si vous les rediffusez publiquement, conservez la mention des sources ; ces données sont soumises à l’ODbL.
+
+À propos des modèles
+  La position, les contours et la hauteur des bâtiments viennent de données réelles ; les façades, les fenêtres, les enseignes, les véhicules et les objets de rue sont générés par le programme et diffèrent de la réalité.
+  Les routes suivent le terrain : les voies surélevées, comme l’autoroute urbaine de Shinjuku, ne sont pas en hauteur. Les viaducs ferroviaires, eux, sont représentés.
+  Toutes les enseignes sont vierges, sans marque ni texte. Si un bâtiment précis doit être reconnaissable, complétez le dessin d’après des photos.
+  Les données datent d’une année précise. Les bâtiments construits ou démolis depuis ne correspondent pas à l’état actuel.
