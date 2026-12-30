@@ -3,9 +3,10 @@
 | | |
 | :---: | :---: |
 | ![新宿 Shinjuku](./docs/shinjuku_air.png) | ![新宿 Shinjuku](./docs/shinjuku_street.png) |
+| ![千葉 Chiba](./docs/chiba_monorail.png) | ![千葉 Chiba](./docs/chiba_air.png) |
 | ![金沢 Kanazawa](./docs/kanazawa_viaduct.png) | ![松本 Matsumoto](./docs/matsumoto_platform.png) |
 
-<sub>新宿 Shinjuku · 金沢 Kanazawa · 松本 Matsumoto<br>国土交通省 Project PLATEAU「3D都市モデル（新宿区、渋谷区、港区、中野区 2025年度；金沢市 2024年度；松本市 2020年度）」, 国土地理院 標高タイル, © OpenStreetMap contributors (ODbL)，加工して作成 / processed</sub>
+<sub>新宿 Shinjuku · 千葉 Chiba · 金沢 Kanazawa · 松本 Matsumoto<br>国土交通省 Project PLATEAU「3D都市モデル（新宿区、渋谷区、港区、中野区 2025年度；千葉市 2024年度；金沢市 2024年度；松本市 2020年度）」, 国土地理院 標高タイル, © OpenStreetMap contributors (ODbL)，加工して作成 / processed</sub>
 
 [简体中文](#简体中文) · [English](#english) · [繁體中文](#繁體中文) · [日本語](#日本語) · [한국어](#한국어) · [Français](#français)
 
@@ -15,9 +16,9 @@
 
 ### 下载和启动
 
-1. 打开[最新版本](https://github.com/saerdodus/manga-city-viewer/releases/latest)，下载程序的压缩包。里面已经有金泽站和松本站两个模型，半径各 600 米。
+1. 打开[最新版本](https://github.com/saerdodus/manga-city-viewer/releases/latest)，下载 `manga-city-viewer-1.1-windows.zip`。里面有四座城市：千叶站和新宿站（半径各 2 公里），金泽站和松本站（半径各 600 米）。
 2. 完整解压，双击 `manga-city-viewer.exe`。不需要安装。
-3. 新宿站（半径 2 公里）是单独的下载。解压后把两个文件放进 `model` 文件夹，下次启动时就能选到。这个模型很大，需要更多内存和更好的显卡。
+3. 启动时先选一座城市。之后想换，点画面上方的“切换城市”，不用关程序。千叶和新宿的模型很大，需要更多内存和更好的显卡；电脑较慢时先用金泽或松本。
 
 程序没有数字签名，第一次打开时 Windows 可能会提示。点“更多信息”，再点“仍要运行”。
 
@@ -61,9 +62,9 @@ Walk around in 3D models made from real city data, find a camera angle, and expo
 
 ### Download and start
 
-1. Open the [latest release](https://github.com/saerdodus/manga-city-viewer/releases/latest) and download the archive with the program. It already contains two models, Kanazawa Station and Matsumoto Station, each with a radius of 600 m.
+1. Open the [latest release](https://github.com/saerdodus/manga-city-viewer/releases/latest) and download `manga-city-viewer-1.1-windows.zip`. It contains four cities: Chiba Station and Shinjuku Station, each with a radius of 2 km, and Kanazawa Station and Matsumoto Station, each with a radius of 600 m.
 2. Unpack all of it and double-click `manga-city-viewer.exe`. Nothing needs to be installed.
-3. Shinjuku Station (radius 2 km) is a separate download. Unpack it and put its two files into the `model` folder; you can choose it at the next start. This model is large and needs more memory and a better graphics card.
+3. The program asks which city to open. To change it later, click "Change city" at the top of the view; there is no need to close the program. Chiba and Shinjuku are large and need more memory and a better graphics card. On a slower computer, start with Kanazawa or Matsumoto.
 
 The program has no digital signature, so Windows may show a warning the first time you open it. Click "More info", then "Run anyway".
 

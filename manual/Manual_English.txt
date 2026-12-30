@@ -1,4 +1,4 @@
-﻿Manga Viewfinder 1.0
+﻿Manga Viewfinder 1.1
 
 3D models made from real city data, for finding camera angles and making pictures for manga backgrounds.
 
@@ -10,10 +10,10 @@ Starting
 
 City models
   The models are in the "model" folder next to the program. Each city has two files with the same name, one ending in .citymodel and one in .objects. Keep them together. Without the .objects file the city still opens, but you can't click objects to hide them.
-  The download contains Kanazawa Station and Matsumoto Station, each with a radius of 600 m.
-  Shinjuku Station (radius 2 km) is a separate download. Unpack it and put its two files into the "model" folder. This model is large and needs more memory and a better graphics card.
-  If there are several models, the program asks at every start which city to open. The cities are listed by their Japanese names: 金沢駅 is Kanazawa, 松本駅 is Matsumoto, 新宿駅 is Shinjuku. If there is only one model, it opens directly.
-  To change to another city, close the program and open it again.
+  The download contains four cities: Chiba Station and Shinjuku Station, each with a radius of 2 km, and Kanazawa Station and Matsumoto Station, each with a radius of 600 m.
+  Chiba and Shinjuku are large and need more memory and a better graphics card. On a slower computer, start with Kanazawa or Matsumoto. You can move the two files of a city you don't need out of the "model" folder.
+  If there are several models, the program asks at every start which city to open. Chiba is listed as "Chiba Station area, 2 km", the others by their Japanese names: 金沢駅 is Kanazawa, 松本駅 is Matsumoto, 新宿駅 is Shinjuku. If there is only one model, it opens directly.
+  To change to another city while the program is running, click "Change city" at the top of the view. Format, light and style stay the same, and when you come back to a city you are where you left it.
 
 Language
   Use the globe icon at the top right to switch: 简体中文, 繁體中文, English, 日本語, 한국어, Français. The change takes effect at once and is remembered the next time you open the program.

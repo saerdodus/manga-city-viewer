@@ -1,4 +1,4 @@
-﻿Viseur manga 1.0
+﻿Viseur manga 1.1
 
 Des maquettes 3D tirées de données urbaines réelles, pour chercher un angle et créer des images de décor de manga.
 
@@ -10,10 +10,10 @@ Démarrage
 
 Modèles de ville
   Les modèles sont dans le dossier model, à côté du programme. Chaque ville comprend deux fichiers du même nom, l’un en .citymodel, l’autre en .objects ; ils doivent rester ensemble. Sans le fichier .objects, la ville s’ouvre quand même, mais vous ne pouvez pas masquer d’objets d’un clic.
-  Le téléchargement contient la gare de Kanazawa et la gare de Matsumoto, avec un rayon de 600 m chacune.
-  La gare de Shinjuku (rayon de 2 km) se télécharge à part : décompressez l’archive et placez ses deux fichiers dans le dossier model. Ce modèle est volumineux ; il demande plus de mémoire et une meilleure carte graphique.
-  S’il y a plusieurs modèles, le programme demande à chaque démarrage quelle ville ouvrir. Les villes y sont indiquées par leur nom japonais : 金沢駅 pour Kanazawa, 松本駅 pour Matsumoto, 新宿駅 pour Shinjuku. S’il n’y en a qu’un, il s’ouvre directement.
-  Pour changer de ville, fermez le programme et rouvrez-le.
+  Le téléchargement contient quatre villes : les gares de Chiba et de Shinjuku, avec un rayon de 2 km chacune, et celles de Kanazawa et de Matsumoto, avec un rayon de 600 m chacune.
+  Les modèles de Chiba et de Shinjuku sont volumineux ; ils demandent plus de mémoire et une meilleure carte graphique. Sur un ordinateur plus lent, commencez par Kanazawa ou Matsumoto. Vous pouvez sortir du dossier model les deux fichiers d’une ville dont vous n’avez pas besoin.
+  S’il y a plusieurs modèles, le programme demande à chaque démarrage quelle ville ouvrir. Chiba y figure sous le nom « Gare de Chiba, 2 km alentour », les autres villes sous leur nom japonais : 金沢駅 pour Kanazawa, 松本駅 pour Matsumoto, 新宿駅 pour Shinjuku. S’il n’y en a qu’un, il s’ouvre directement.
+  Pour changer de ville sans fermer le programme, cliquez sur « Changer de ville » en haut de la vue. Le format, la lumière et le style sont conservés ; en revenant dans une ville, vous retrouvez votre dernier point de vue.
 
 Langue
   L’icône de globe en haut à droite permet de choisir : 简体中文, 繁體中文, English, 日本語, 한국어, Français. Le changement est immédiat et conservé pour la prochaine ouverture.
